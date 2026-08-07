@@ -1,3 +1,13 @@
 body {
   text-align: center;
+  color: #d6d6d6;
+  text-shadow: 1px 1px 2px #ccc;
+  background-color: #181818;
+
+  font-family: 'Arial';
+
+  img {
+    width: 500px;
+    height: 500px;
+  }
 }
